@@ -373,6 +373,16 @@
       "sha": "0a5aab094b0fc1d648c323da553e6dad85fa01aa",
       "downloadUrl": "https://raw.githubusercontent.com/elpapityo/PluginJPHelper/main/Dictionaries/Community/BMR_v0.5.csv",
       "deleteKeyHash": "ae7c33ad81af6b8bce27aed383534ae18474bb44ba7ad593d7df045e73281443"
+    },
+    {
+      "fileName": "GatherBuddyReborn_v0.3.csv",
+      "pluginName": "GatherBuddyReborn",
+      "owner": "エルパ（開発者）",
+      "note": "GBRアップデート",
+      "updated": "2026-12-23",
+      "sha": "3cc031d9380764eb2aa2b2ee3722c85162bb88b6",
+      "downloadUrl": "https://raw.githubusercontent.com/elpapityo/PluginJPHelper/main/Dictionaries/Community/GatherBuddyReborn_v0.3.csv",
+      "deleteKeyHash": "2e77c9873cf917c631707b261534d37694fa0c9987a908c74c0c4711ec390d55"
     }
   ]
 }
