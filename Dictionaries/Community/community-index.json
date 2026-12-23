@@ -363,6 +363,16 @@
       "sha": "d87bf0e375a0b61f381539c9a73a897335810d65",
       "downloadUrl": "https://raw.githubusercontent.com/elpapityo/PluginJPHelper/main/Dictionaries/Community/GatherBuddyReborn_v0.2.csv",
       "deleteKeyHash": "976c48520b4698bc3a97cafce5f28da51fbce263ab53b66709c66eb5d79be4e8"
+    },
+    {
+      "fileName": "BMR_v0.5.csv",
+      "pluginName": "BMR",
+      "owner": "エルパ（開発者）",
+      "note": "BMR辞書アップデート",
+      "updated": "2026-12-23",
+      "sha": "0a5aab094b0fc1d648c323da553e6dad85fa01aa",
+      "downloadUrl": "https://raw.githubusercontent.com/elpapityo/PluginJPHelper/main/Dictionaries/Community/BMR_v0.5.csv",
+      "deleteKeyHash": "ae7c33ad81af6b8bce27aed383534ae18474bb44ba7ad593d7df045e73281443"
     }
   ]
 }
