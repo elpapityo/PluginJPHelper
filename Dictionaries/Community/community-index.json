@@ -383,6 +383,16 @@
       "sha": "3cc031d9380764eb2aa2b2ee3722c85162bb88b6",
       "downloadUrl": "https://raw.githubusercontent.com/elpapityo/PluginJPHelper/main/Dictionaries/Community/GatherBuddyReborn_v0.3.csv",
       "deleteKeyHash": "2e77c9873cf917c631707b261534d37694fa0c9987a908c74c0c4711ec390d55"
+    },
+    {
+      "fileName": "RSR_v0.7.csv",
+      "pluginName": "RotationSolver",
+      "owner": "エルパ（開発者）",
+      "note": "RSR編集",
+      "updated": "2026-12-23",
+      "sha": "a7e4f235d91fc4deafa3ee1f085b257e6340a007",
+      "downloadUrl": "https://raw.githubusercontent.com/elpapityo/PluginJPHelper/main/Dictionaries/Community/RSR_v0.7.csv",
+      "deleteKeyHash": "6ca7cc4a9bdf2131fc1a0ad1f3202fa34d63de5c2f5f1a6c2e48ae72f551e6a4"
     }
   ]
 }
